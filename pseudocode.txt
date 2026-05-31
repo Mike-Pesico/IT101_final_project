@@ -1,0 +1,15 @@
+START
+Initialize score
+Initialize used_questions
+
+WHILE questions remain
+    Display board
+    Get category
+    Get point value
+    Validate input
+    Ask question
+    Update score
+END WHILE
+
+Display final score
+END
