@@ -44,7 +44,7 @@ def ask_question(category, value):
 
     user_answer = input("Your answer: ").strip().lower()
 
-    if user_answer == answer:
+    if user_answer == answer.lower():
         print("Correct!")
         score += value
     else:
@@ -68,7 +68,7 @@ while True:
         print("Invalid category.")
         continue
 
-    value_input = input("Choose a point value: ")
+    value_input = input("Choose a point value: ").strip()
 
     if not value_input.isdigit():
         print("Please enter a valid number.")
